@@ -137,16 +137,6 @@ También puedes usar el superusuario creado con `createsuperuser`.
 
 ---
 
-## 📸 Evidencias solicitadas
-
-El trabajo incluye capturas de pantalla de:
-
-• Registro de usuario  
-• Inicio de sesión correcto  
-• Acceso a vista protegida  
-
----
-
 ## 🧠 Tecnologías utilizadas
 
 • Python  
