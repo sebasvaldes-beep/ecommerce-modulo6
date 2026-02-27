@@ -1,0 +1,23 @@
+{% extends "cuentas/base.html" %}
+{% block content %}
+
+<h2 class="mb-4 text-center">🔐 Iniciar Sesión</h2>
+
+<form method="post">
+    {% csrf_token %}
+    <div class="mb-3">
+        <label>Usuario</label>
+        {{ form.username }}
+    </div>
+
+    <div class="mb-3">
+        <label>Contraseña</label>
+        {{ form.password }}
+    </div>
+
+    <div class="text-center">
+        <button class="btn btn-primary">Ingresar</button>
+    </div>
+</form>
+
+{% endblock %}

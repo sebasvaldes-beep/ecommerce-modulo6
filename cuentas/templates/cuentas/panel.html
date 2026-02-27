@@ -1,0 +1,32 @@
+{% extends "cuentas/base.html" %}
+{% block content %}
+
+<h2 class="mb-4">🎉 Bienvenido {{ user.username }}</h2>
+
+<div class="row">
+    <div class="col-md-4">
+        <div class="card text-center p-3 shadow-sm">
+            <h5>📦 Productos</h5>
+            <p>Ver catálogo</p>
+            <button class="btn btn-outline-primary">Entrar</button>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card text-center p-3 shadow-sm">
+            <h5>🧾 Pedidos</h5>
+            <p>Historial de compras</p>
+            <button class="btn btn-outline-success">Entrar</button>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card text-center p-3 shadow-sm">
+            <h5>⚙️ Cuenta</h5>
+            <p>Configuración</p>
+            <button class="btn btn-outline-dark">Entrar</button>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

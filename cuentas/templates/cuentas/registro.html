@@ -1,0 +1,15 @@
+{% extends "cuentas/base.html" %}
+{% block content %}
+
+<h2 class="mb-4 text-center">📝 Crear Cuenta</h2>
+
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+
+    <div class="text-center">
+        <button class="btn btn-success">Crear Usuario</button>
+    </div>
+</form>
+
+{% endblock %}
